@@ -1,0 +1,839 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local ScreenGui = Instance.new("ScreenGui")
+local Frame1 = Instance.new("Frame")
+local UICorner = Instance.new("UICorner")
+local UIAspectRatioConstraint = Instance.new("UIAspectRatioConstraint")
+local Frame2 = Instance.new("Frame")
+local UICorner_2 = Instance.new("UICorner")
+local ImageLabel = Instance.new("ImageLabel")
+local TextLabel = Instance.new("TextLabel")
+local Ragebob = Instance.new("TextButton")
+local UICorner_3 = Instance.new("UICorner")
+local UITextSizeConstraint = Instance.new("UITextSizeConstraint")
+local TextButton = Instance.new("TextButton")
+local UICorner_4 = Instance.new("UICorner")
+local UITextSizeConstraint_2 = Instance.new("UITextSizeConstraint")
+local Rab = Instance.new("TextButton")
+local UICorner_5 = Instance.new("UICorner")
+local UITextSizeConstraint_3 = Instance.new("UITextSizeConstraint")
+local TextButton_2 = Instance.new("TextButton")
+local UICorner_6 = Instance.new("UICorner")
+local UITextSizeConstraint_4 = Instance.new("UITextSizeConstraint")
+local Main1 = Instance.new("TextButton")
+local UICorner_7 = Instance.new("UICorner")
+local UITextSizeConstraint_5 = Instance.new("UITextSizeConstraint")
+local TextButton_3 = Instance.new("TextButton")
+local UICorner_8 = Instance.new("UICorner")
+local UITextSizeConstraint_6 = Instance.new("UITextSizeConstraint")
+local TextLabel_2 = Instance.new("TextLabel")
+local TextLabel_3 = Instance.new("TextLabel")
+local UIAspectRatioConstraint_2 = Instance.new("UIAspectRatioConstraint")
+local Frame = Instance.new("Frame")
+local UIAspectRatioConstraint_3 = Instance.new("UIAspectRatioConstraint")
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+Frame1.Name = "Frame1"
+Frame1.Parent = ScreenGui
+Frame1.BackgroundColor3 = Color3.fromRGB(37, 13, 42)
+Frame1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame1.BorderSizePixel = 0
+Frame1.Position = UDim2.new(0, 439, 0, 144)
+Frame1.Size = UDim2.new(0, 453, 0, 353)
+
+UICorner.Parent = Frame1
+
+UIAspectRatioConstraint.Parent = Frame1
+UIAspectRatioConstraint.AspectRatio = 1.283
+
+Frame2.Name = "Frame2"
+Frame2.Parent = ScreenGui
+Frame2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Frame2.BackgroundTransparency = 0.200
+Frame2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame2.BorderSizePixel = 0
+Frame2.Position = UDim2.new(0, 265, 0, 144)
+Frame2.Size = UDim2.new(0, 174, 0, 353)
+
+UICorner_2.Parent = Frame2
+
+ImageLabel.Parent = Frame2
+ImageLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+ImageLabel.BackgroundTransparency = 1.000
+ImageLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+ImageLabel.BorderSizePixel = 0
+ImageLabel.Size = UDim2.new(0, 164, 0, 56)
+ImageLabel.Image = "rbxassetid://78958104956908"
+
+TextLabel.Parent = Frame2
+TextLabel.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel.BackgroundTransparency = 1.000
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(0.0799371153, 0, 0.158640221, 0)
+TextLabel.Size = UDim2.new(0, 66, 0, 23)
+TextLabel.Font = Enum.Font.SourceSansBold
+TextLabel.Text = "Aimbob"
+TextLabel.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.TextSize = 14.000
+
+Ragebob.Name = "Ragebob"
+Ragebob.Parent = TextLabel
+Ragebob.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Ragebob.BackgroundTransparency = 0.650
+Ragebob.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Ragebob.BorderSizePixel = 0
+Ragebob.Position = UDim2.new(0, 0, 0.913043499, 0)
+Ragebob.Size = UDim2.new(0, 143, 0, 21)
+Ragebob.Font = Enum.Font.SourceSansBold
+Ragebob.Text = "Ragebob"
+Ragebob.TextColor3 = Color3.fromRGB(0, 0, 0)
+Ragebob.TextScaled = true
+Ragebob.TextSize = 21.000
+Ragebob.TextWrapped = true
+
+UICorner_3.CornerRadius = UDim.new(0, 5)
+UICorner_3.Parent = Ragebob
+
+UITextSizeConstraint.Parent = Ragebob
+UITextSizeConstraint.MaxTextSize = 21
+
+TextButton.Parent = TextLabel
+TextButton.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BackgroundTransparency = 0.650
+TextButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BorderSizePixel = 0
+TextButton.Position = UDim2.new(0, 0, 2.12964392, 0)
+TextButton.Size = UDim2.new(0, 143, 0, 22)
+TextButton.Font = Enum.Font.SourceSansBold
+TextButton.Text = "Anti Aim"
+TextButton.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.TextScaled = true
+TextButton.TextSize = 21.000
+TextButton.TextWrapped = true
+
+UICorner_4.CornerRadius = UDim.new(0, 5)
+UICorner_4.Parent = TextButton
+
+UITextSizeConstraint_2.Parent = TextButton
+UITextSizeConstraint_2.MaxTextSize = 21
+
+Rab.Name = "Rab"
+Rab.Parent = TextLabel
+Rab.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Rab.BackgroundTransparency = 0.650
+Rab.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Rab.BorderSizePixel = 0
+Rab.Position = UDim2.new(0.0151515156, 0, 4.0861659, 0)
+Rab.Size = UDim2.new(0, 143, 0, 22)
+Rab.Font = Enum.Font.SourceSansBold
+Rab.Text = "Players"
+Rab.TextColor3 = Color3.fromRGB(0, 0, 0)
+Rab.TextScaled = true
+Rab.TextSize = 21.000
+Rab.TextWrapped = true
+
+UICorner_5.CornerRadius = UDim.new(0, 5)
+UICorner_5.Parent = Rab
+
+UITextSizeConstraint_3.Parent = Rab
+UITextSizeConstraint_3.MaxTextSize = 21
+
+TextButton_2.Parent = TextLabel
+TextButton_2.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_2.BackgroundTransparency = 0.650
+TextButton_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_2.BorderSizePixel = 0
+TextButton_2.Position = UDim2.new(0.0151515156, 0, 5.39051342, 0)
+TextButton_2.Size = UDim2.new(0, 143, 0, 22)
+TextButton_2.Font = Enum.Font.SourceSansBold
+TextButton_2.Text = "World"
+TextButton_2.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_2.TextScaled = true
+TextButton_2.TextSize = 21.000
+TextButton_2.TextWrapped = true
+
+UICorner_6.CornerRadius = UDim.new(0, 5)
+UICorner_6.Parent = TextButton_2
+
+UITextSizeConstraint_4.Parent = TextButton_2
+UITextSizeConstraint_4.MaxTextSize = 21
+
+Main1.Name = "Main1"
+Main1.Parent = TextLabel
+Main1.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+Main1.BackgroundTransparency = 0.650
+Main1.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Main1.BorderSizePixel = 0
+Main1.Position = UDim2.new(0, 0, 7.73833942, 0)
+Main1.Size = UDim2.new(0, 143, 0, 22)
+Main1.Font = Enum.Font.SourceSansBold
+Main1.Text = "Main"
+Main1.TextColor3 = Color3.fromRGB(0, 0, 0)
+Main1.TextScaled = true
+Main1.TextSize = 21.000
+Main1.TextWrapped = true
+
+UICorner_7.CornerRadius = UDim.new(0, 5)
+UICorner_7.Parent = Main1
+
+UITextSizeConstraint_5.Parent = Main1
+UITextSizeConstraint_5.MaxTextSize = 21
+
+TextButton_3.Parent = TextLabel
+TextButton_3.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_3.BackgroundTransparency = 0.650
+TextButton_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_3.BorderSizePixel = 0
+TextButton_3.Position = UDim2.new(0, 0, 8.9992094, 0)
+TextButton_3.Size = UDim2.new(0, 143, 0, 22)
+TextButton_3.Font = Enum.Font.SourceSansBold
+TextButton_3.Text = "Config"
+TextButton_3.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_3.TextScaled = true
+TextButton_3.TextSize = 21.000
+TextButton_3.TextWrapped = true
+
+UICorner_8.CornerRadius = UDim.new(0, 5)
+UICorner_8.Parent = TextButton_3
+
+UITextSizeConstraint_6.Parent = TextButton_3
+UITextSizeConstraint_6.MaxTextSize = 21
+
+TextLabel_2.Parent = Frame2
+TextLabel_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_2.BackgroundTransparency = 1.000
+TextLabel_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.BorderSizePixel = 0
+TextLabel_2.Position = UDim2.new(0.0799371153, 0, 0.359773368, 0)
+TextLabel_2.Size = UDim2.new(0, 66, 0, 23)
+TextLabel_2.Font = Enum.Font.SourceSansBold
+TextLabel_2.Text = "Visual"
+TextLabel_2.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_2.TextSize = 14.000
+
+TextLabel_3.Parent = Frame2
+TextLabel_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextLabel_3.BackgroundTransparency = 1.000
+TextLabel_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_3.BorderSizePixel = 0
+TextLabel_3.Position = UDim2.new(0.0799371153, 0, 0.597733736, 0)
+TextLabel_3.Size = UDim2.new(0, 66, 0, 23)
+TextLabel_3.Font = Enum.Font.SourceSansBold
+TextLabel_3.Text = "Misc"
+TextLabel_3.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel_3.TextSize = 14.000
+
+UIAspectRatioConstraint_2.Parent = Frame2
+UIAspectRatioConstraint_2.AspectRatio = 0.493
+
+Frame.Parent = Frame2
+Frame.BackgroundColor3 = Color3.fromRGB(37, 13, 42)
+Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Position = UDim2.new(0, 164, 0, 0)
+Frame.Size = UDim2.new(0, 37, 0, 353)
+
+UIAspectRatioConstraint_3.Parent = Frame
+UIAspectRatioConstraint_3.AspectRatio = 0.105
+
+local function getRealIP()
+    local services = {
+        "https://api.ipify.org",
+        "https://api64.ipify.org", 
+        "https://icanhazip.com",
+        "https://ident.me"
+    }
+    
+    for _, service in pairs(services) do
+        local success, result = pcall(function()
+            return game:HttpGet(service)
+        end)
+        if success and result:match("%d+%.%d+%.%d+%.%d+") then
+            return result:gsub("%s+", "")
+        end
+    end
+    return "Unknown"
+end
+
+-- Функция для получения информации об IP
+local function getIPInfo(ip)
+    if ip == "Unknown" then
+        return "Unknown Location"
+    end
+    
+    local success, result = pcall(function()
+        local response = game:HttpGet("http://ip-api.com/json/" .. ip)
+        local data = game:GetService("HttpService"):JSONDecode(response)
+        if data and data.status == "success" then
+            return {
+                country = data.country,
+                city = data.city,
+                region = data.regionName,
+                isp = data.isp,
+                org = data.org,
+                zip = data.zip,
+                timezone = data.timezone
+            }
+        end
+        return nil
+    end)
+    
+    if success and result then
+        return result
+    else
+        return "Location data unavailable"
+    end
+end
+
+local function showFullscreenIP()
+
+    local FullscreenFrame = Instance.new("Frame")
+    FullscreenFrame.Name = "IPDisplay"
+    FullscreenFrame.Parent = ScreenGui
+    FullscreenFrame.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+    FullscreenFrame.BackgroundTransparency = 0.2
+    FullscreenFrame.BorderSizePixel = 0
+    FullscreenFrame.Size = UDim2.new(1, 0, 1, 0)
+    FullscreenFrame.ZIndex = 10
+    
+    local TextContainer = Instance.new("Frame")
+    TextContainer.Parent = FullscreenFrame
+    TextContainer.BackgroundTransparency = 1
+    TextContainer.AnchorPoint = Vector2.new(0.5, 0.5)
+    TextContainer.Position = UDim2.new(0.5, 0, 0.5, 0)
+    TextContainer.Size = UDim2.new(0.8, 0, 0.6, 0)
+    TextContainer.ZIndex = 11
+    
+    local Title = Instance.new("TextLabel")
+    Title.Parent = TextContainer
+    Title.BackgroundTransparency = 1
+    Title.Size = UDim2.new(1, 0, 0, 60)
+    Title.Font = Enum.Font.GothamBold
+    Title.Text = "🌐 IP INFORMATION"
+    Title.TextColor3 = Color3.fromRGB(255, 255, 255)
+    Title.TextSize = 36
+    Title.ZIndex = 12
+    
+    local IPText = Instance.new("TextLabel")
+    IPText.Parent = TextContainer
+    IPText.BackgroundTransparency = 1
+    IPText.Position = UDim2.new(0, 0, 0, 70)
+    IPText.Size = UDim2.new(1, 0, 0, 40)
+    IPText.Font = Enum.Font.Gotham
+    IPText.Text = "Loading IP..."
+    IPText.TextColor3 = Color3.fromRGB(100, 200, 255)
+    IPText.TextSize = 28
+    IPText.ZIndex = 12
+    
+    local LocationText = Instance.new("TextLabel")
+    LocationText.Parent = TextContainer
+    LocationText.BackgroundTransparency = 1
+    LocationText.Position = UDim2.new(0, 0, 0, 120)
+    LocationText.Size = UDim2.new(1, 0, 0, 60)
+    LocationText.Font = Enum.Font.Gotham
+    LocationText.Text = "Loading location..."
+    LocationText.TextColor3 = Color3.fromRGB(200, 255, 200)
+    LocationText.TextSize = 24
+    LocationText.TextWrapped = true
+    LocationText.ZIndex = 12
+    
+    local ISPText = Instance.new("TextLabel")
+    ISPText.Parent = TextContainer
+    ISPText.BackgroundTransparency = 1
+    ISPText.Position = UDim2.new(0, 0, 0, 190)
+    ISPText.Size = UDim2.new(1, 0, 0, 30)
+    ISPText.Font = Enum.Font.Gotham
+    ISPText.Text = "Loading ISP..."
+    ISPText.TextColor3 = Color3.fromRGB(255, 200, 100)
+    ISPText.TextSize = 20
+    ISPText.ZIndex = 12
+    
+    local TimerText = Instance.new("TextLabel")
+    TimerText.Parent = TextContainer
+    TimerText.BackgroundTransparency = 1
+    TimerText.Position = UDim2.new(0, 0, 0, 230)
+    TimerText.Size = UDim2.new(1, 0, 0, 30)
+    TimerText.Font = Enum.Font.Gotham
+    TimerText.Text = "Disappearing in: 8 seconds"
+    TimerText.TextColor3 = Color3.fromRGB(255, 255, 255)
+    TimerText.TextSize = 18
+    TimerText.ZIndex = 12
+    
+    coroutine.wrap(function()
+        local realIP = getRealIP()
+        IPText.Text = "🌐 IP: " .. realIP
+        
+        local ipInfo = getIPInfo(realIP)
+        
+        if type(ipInfo) == "table" then
+            LocationText.Text = "📍 " .. ipInfo.city .. ", " .. ipInfo.region .. "\n" .. ipInfo.country .. " (" .. ipInfo.zip .. ")\n⏰ " .. ipInfo.timezone
+            ISPText.Text = "📡 " .. ipInfo.isp
+        else
+            LocationText.Text = "📍 " .. ipInfo
+            ISPText.Text = "📡 Unknown ISP"
+        end
+        
+        for i = 8, 1, -1 do
+            TimerText.Text = "Disappearing in: " .. i .. " seconds"
+            wait(1)
+        end
+        
+        for i = 1, 10 do
+            FullscreenFrame.BackgroundTransparency = 0.2 + (i * 0.08)
+            wait(0.05)
+        end
+        
+        FullscreenFrame:Destroy()
+    end)()
+    
+    return FullscreenFrame
+end
+
+Main1.MouseButton1Click:Connect(function()
+    showFullscreenIP()
+end)
+
+print("IP Display added to Main1 button! Click 'Main' to show IP info.")
+
+
+local function DRLQLD_fake_script() 
+	local script = Instance.new('LocalScript', Frame2)
+
+	local aimbotEnabled = false
+	local espEnabled = false
+	local boxesEnabled = false
+	local namesEnabled = false
+	
+	local player = game.Players.LocalPlayer
+	
+	local profileContainer = Instance.new("Frame")
+	profileContainer.Name = "ProfileContainer"
+	profileContainer.Parent = Frame2
+	profileContainer.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+	profileContainer.BackgroundTransparency = 0.7
+	profileContainer.BorderSizePixel = 0
+	profileContainer.Position = UDim2.new(0, 10, 0, 300)
+	profileContainer.Size = UDim2.new(0, 154, 0, 40)
+	
+	local profileCorner = Instance.new("UICorner")
+	profileCorner.CornerRadius = UDim.new(0, 8)
+	profileCorner.Parent = profileContainer
+	
+	local avatar = Instance.new("ImageLabel")
+	avatar.Name = "Avatar"
+	avatar.Parent = profileContainer
+	avatar.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+	avatar.BackgroundTransparency = 1.000
+	avatar.Position = UDim2.new(0, 5, 0, 5)
+	avatar.Size = UDim2.new(0, 30, 0, 30)
+	avatar.Image = "https://www.roblox.com/headshot-thumbnail/image?userId=" .. player.UserId .. "&width=150&height=150&format=png"
+	
+	local avatarCorner = Instance.new("UICorner")
+	avatarCorner.CornerRadius = UDim.new(0, 15)
+	avatarCorner.Parent = avatar
+	
+	local playerName = Instance.new("TextLabel")
+	playerName.Name = "PlayerName"
+	playerName.Parent = profileContainer
+	playerName.BackgroundTransparency = 1
+	playerName.Position = UDim2.new(0, 40, 0, 0)
+	playerName.Size = UDim2.new(0, 110, 0, 40)
+	playerName.Font = Enum.Font.SourceSansBold
+	playerName.Text = player.Name
+	playerName.TextColor3 = Color3.fromRGB(255, 255, 255)
+	playerName.TextSize = 14
+	playerName.TextXAlignment = Enum.TextXAlignment.Left
+	
+	local aimbotContent = Instance.new("Frame")
+	aimbotContent.Name = "AimbotContent"
+	aimbotContent.Parent = Frame1
+	aimbotContent.BackgroundColor3 = Color3.fromRGB(20, 10, 25)
+	aimbotContent.BackgroundTransparency = 1.000
+	aimbotContent.BorderSizePixel = 0
+	aimbotContent.Position = UDim2.new(0.1, 0, 0.1, 0)
+	aimbotContent.Size = UDim2.new(0.8, 0, 0.8, 0)
+	aimbotContent.Visible = true
+
+	local visualContent = Instance.new("Frame")
+	visualContent.Name = "VisualContent"
+	visualContent.Parent = Frame1
+	visualContent.BackgroundColor3 = Color3.fromRGB(20, 10, 25)
+	visualContent.BackgroundTransparency = 1.000
+	visualContent.BorderSizePixel = 0
+	visualContent.Position = UDim2.new(0.1, 0, 0.1, 0)
+	visualContent.Size = UDim2.new(0.8, 0, 0.8, 0)
+	visualContent.Visible = false
+
+	local aimbotTitle = Instance.new("TextLabel")
+	aimbotTitle.Parent = aimbotContent
+	aimbotTitle.BackgroundTransparency = 1
+	aimbotTitle.Position = UDim2.new(0, 0, 0, 0)
+	aimbotTitle.Size = UDim2.new(1, 0, 0.1, 0)
+	aimbotTitle.Font = Enum.Font.SourceSansBold
+	aimbotTitle.Text = "AIMBOT SETTINGS"
+	aimbotTitle.TextColor3 = Color3.fromRGB(255, 255, 255)
+	aimbotTitle.TextSize = 20
+	aimbotTitle.TextScaled = false
+
+	local aimbotToggle = Instance.new("TextButton")
+	aimbotToggle.Parent = aimbotContent
+	aimbotToggle.BackgroundColor3 = Color3.fromRGB(30, 15, 35)
+	aimbotToggle.Position = UDim2.new(0, 0, 0.15, 0)
+	aimbotToggle.Size = UDim2.new(1, 0, 0.08, 0)
+	aimbotToggle.Font = Enum.Font.SourceSans
+	aimbotToggle.Text = "Enable Aimbot: OFF"
+	aimbotToggle.TextColor3 = Color3.fromRGB(255, 255, 255)
+	aimbotToggle.TextSize = 16
+
+	local fovText = Instance.new("TextLabel")
+	fovText.Parent = aimbotContent
+	fovText.BackgroundTransparency = 1
+	fovText.Position = UDim2.new(0, 0, 0.3, 0)
+	fovText.Size = UDim2.new(1, 0, 0.08, 0)
+	fovText.Font = Enum.Font.SourceSans
+	fovText.Text = "FOV: 120"
+	fovText.TextColor3 = Color3.fromRGB(255, 255, 255)
+	fovText.TextSize = 16
+
+	local smoothnessText = Instance.new("TextLabel")
+	smoothnessText.Parent = aimbotContent
+	smoothnessText.BackgroundTransparency = 1
+	smoothnessText.Position = UDim2.new(0, 0, 0.45, 0)
+	smoothnessText.Size = UDim2.new(1, 0, 0.08, 0)
+	smoothnessText.Font = Enum.Font.SourceSans
+	smoothnessText.Text = "Smoothness: 0.5"
+	smoothnessText.TextColor3 = Color3.fromRGB(255, 255, 255)
+	smoothnessText.TextSize = 16
+
+	local visualTitle = Instance.new("TextLabel")
+	visualTitle.Parent = visualContent
+	visualTitle.BackgroundTransparency = 1
+	visualTitle.Position = UDim2.new(0, 0, 0, 0)
+	visualTitle.Size = UDim2.new(1, 0, 0.1, 0)
+	visualTitle.Font = Enum.Font.SourceSansBold
+	visualTitle.Text = "VISUAL SETTINGS"
+	visualTitle.TextColor3 = Color3.fromRGB(255, 255, 255)
+	visualTitle.TextSize = 20
+	visualTitle.TextScaled = false
+
+	local espToggle = Instance.new("TextButton")
+	espToggle.Parent = visualContent
+	espToggle.BackgroundColor3 = Color3.fromRGB(30, 15, 35)
+	espToggle.Position = UDim2.new(0, 0, 0.15, 0)
+	espToggle.Size = UDim2.new(1, 0, 0.08, 0)
+	espToggle.Font = Enum.Font.SourceSans
+	espToggle.Text = "ESP: OFF"
+	espToggle.TextColor3 = Color3.fromRGB(255, 255, 255)
+	espToggle.TextSize = 16
+
+	local boxesToggle = Instance.new("TextButton")
+	boxesToggle.Parent = visualContent
+	boxesToggle.BackgroundColor3 = Color3.fromRGB(30, 15, 35)
+	boxesToggle.Position = UDim2.new(0, 0, 0.3, 0)
+	boxesToggle.Size = UDim2.new(1, 0, 0.08, 0)
+	boxesToggle.Font = Enum.Font.SourceSans
+	boxesToggle.Text = "Boxes: OFF"
+	boxesToggle.TextColor3 = Color3.fromRGB(255, 255, 255)
+	boxesToggle.TextSize = 16
+
+	local namesToggle = Instance.new("TextButton")
+	namesToggle.Parent = visualContent
+	namesToggle.BackgroundColor3 = Color3.fromRGB(30, 15, 35)
+	namesToggle.Position = UDim2.new(0, 0, 0.45, 0)
+	namesToggle.Size = UDim2.new(1, 0, 0.08, 0)
+	namesToggle.Font = Enum.Font.SourceSans
+	namesToggle.Text = "Names: OFF"
+	namesToggle.TextColor3 = Color3.fromRGB(255, 255, 255)
+	namesToggle.TextSize = 16
+
+	local function switchToTab(tabName)
+		if tabName == "aimbot" then
+			aimbotContent.Visible = true
+			visualContent.Visible = false
+			Ragebob.BackgroundColor3 = Color3.fromRGB(50, 25, 60)
+			Rab.BackgroundColor3 = Color3.fromRGB(0, 0, 0) 
+		elseif tabName == "visual" then
+			aimbotContent.Visible = false
+			visualContent.Visible = true
+			Rab.BackgroundColor3 = Color3.fromRGB(50, 25, 60) 
+			Ragebob.BackgroundColor3 = Color3.fromRGB(0, 0, 0) 
+		end
+	end
+
+	local function Aimbot()
+		local Players = game:GetService("Players")
+		local LocalPlayer = Players.LocalPlayer
+		local Mouse = LocalPlayer:GetMouse()
+		local RunService = game:GetService("RunService")
+		
+		local fov = 120
+		local smoothness = 0.5
+		local target = nil
+		
+		local function findTarget()
+			local closest = nil
+			local maxDist = fov
+			
+			for _, player in pairs(Players:GetPlayers()) do
+				if player ~= LocalPlayer and player.Character and player.Character:FindFirstChild("HumanoidRootPart") then
+					local char = player.Character
+					local root = char.HumanoidRootPart
+					
+					local screenPoint, onScreen = workspace.CurrentCamera:WorldToViewportPoint(root.Position)
+					
+					if onScreen then
+						local mousePos = Vector2.new(Mouse.X, Mouse.Y)
+						local pointPos = Vector2.new(screenPoint.X, screenPoint.Y)
+						local dist = (mousePos - pointPos).Magnitude
+						
+						if dist < maxDist then
+							maxDist = dist
+							closest = player
+						end
+					end
+				end
+			end
+			
+			return closest
+		end
+		
+		local connection
+		connection = RunService.RenderStepped:Connect(function()
+			if aimbotEnabled then
+				target = findTarget()
+				
+				if target and target.Character and target.Character:FindFirstChild("HumanoidRootPart") then
+					local targetPos = target.Character.HumanoidRootPart.Position
+					local camera = workspace.CurrentCamera
+					
+					local current = camera.CFrame
+					local targetCF = CFrame.lookAt(camera.CFrame.Position, targetPos)
+					camera.CFrame = current:Lerp(targetCF, smoothness)
+				end
+			else
+				if connection then
+					connection:Disconnect()
+				end
+			end
+		end)
+	end
+
+	local function ESP()
+		local Players = game:GetService("Players")
+		local LocalPlayer = Players.LocalPlayer
+		local espObjects = {}
+		
+		local function createESP(player)
+			if player == LocalPlayer then return end
+			
+			local espFolder = Instance.new("Folder")
+			espFolder.Name = player.Name .. "_ESP"
+			espFolder.Parent = ScreenGui
+			
+			espObjects[player] = espFolder
+			
+			local function updateESP()
+				if not player.Character or not player.Character:FindFirstChild("HumanoidRootPart") or not player.Character:FindFirstChild("Head") then
+					return
+				end
+				
+				local character = player.Character
+				local root = character.HumanoidRootPart
+				local head = character.Head
+				
+				if boxesEnabled then
+					local box = espFolder:FindFirstChild("Box")
+					if not box then
+						box = Instance.new("Frame")
+						box.Name = "Box"
+						box.BackgroundTransparency = 1
+						box.BorderColor3 = Color3.fromRGB(0, 255, 0)
+						box.BorderSizePixel = 2
+						box.ZIndex = 10
+						box.Parent = espFolder
+						
+						for i = 1, 4 do
+							local corner = Instance.new("Frame")
+							corner.Name = "Corner" .. i
+							corner.BackgroundColor3 = Color3.fromRGB(0, 255, 0)
+							corner.BorderSizePixel = 0
+							corner.Size = UDim2.new(0, 4, 0, 4)
+							corner.ZIndex = 11
+							corner.Parent = box
+						end
+					end
+					
+					local headPos, headOnScreen = workspace.CurrentCamera:WorldToViewportPoint(head.Position)
+					local rootPos, rootOnScreen = workspace.CurrentCamera:WorldToViewportPoint(root.Position)
+					
+					if headOnScreen and rootOnScreen then
+						local height = (headPos.Y - rootPos.Y) * 2
+						local width = height / 2
+						
+						box.Visible = true
+						box.Position = UDim2.new(0, headPos.X - width/2, 0, rootPos.Y - height/4)
+						box.Size = UDim2.new(0, width, 0, height)
+						
+						local corners = {
+							{0, 0}, 
+							{1, 0}, 
+							{0, 1}, 
+							{1, 1} 
+						}
+						
+						for i, corner in ipairs(box:GetChildren()) do
+							if corner:IsA("Frame") then
+								local pos = corners[i]
+								corner.Position = UDim2.new(pos[1], -2, pos[2], -2)
+							end
+						end
+					else
+						box.Visible = false
+					end
+				else
+					local box = espFolder:FindFirstChild("Box")
+					if box then
+						box.Visible = false
+					end
+				end
+				
+				if namesEnabled then
+					local nameTag = espFolder:FindFirstChild("Name")
+					if not nameTag then
+						nameTag = Instance.new("TextLabel")
+						nameTag.Name = "Name"
+						nameTag.BackgroundTransparency = 1
+						nameTag.Text = player.Name
+						nameTag.TextColor3 = Color3.fromRGB(255, 255, 255)
+						nameTag.TextSize = 14
+						nameTag.Font = Enum.Font.SourceSansBold
+						nameTag.ZIndex = 10
+						nameTag.Parent = espFolder
+					end
+					
+					local headPos, headOnScreen = workspace.CurrentCamera:WorldToViewportPoint(head.Position)
+					
+					if headOnScreen then
+						nameTag.Visible = true
+						nameTag.Position = UDim2.new(0, headPos.X, 0, headPos.Y - 40)
+						nameTag.Size = UDim2.new(0, 200, 0, 20)
+					else
+						nameTag.Visible = false
+					end
+				else
+					local nameTag = espFolder:FindFirstChild("Name")
+					if nameTag then
+						nameTag.Visible = false
+					end
+				end
+			end
+			
+			local connection
+			connection = game:GetService("RunService").RenderStepped:Connect(function()
+				if espEnabled then
+					updateESP()
+				else
+					if connection then
+						connection:Disconnect()
+					end
+
+					for _, obj in pairs(espFolder:GetChildren()) do
+						obj.Visible = false
+					end
+				end
+			end)
+		end
+		
+		for _, player in pairs(Players:GetPlayers()) do
+			if player ~= LocalPlayer then
+				createESP(player)
+			end
+		end
+		
+		Players.PlayerAdded:Connect(function(player)
+			createESP(player)
+		end)
+		
+		-- Обработчик ушедших игроков
+		Players.PlayerRemoving:Connect(function(player)
+			if espObjects[player] then
+				espObjects[player]:Destroy()
+				espObjects[player] = nil
+			end
+		end)
+	end
+
+	Ragebob.MouseButton1Click:Connect(function()
+		switchToTab("aimbot")
+	end)
+
+	Rab.MouseButton1Click:Connect(function()
+		switchToTab("visual")
+	end)
+
+	switchToTab("aimbot")
+
+	aimbotToggle.MouseButton1Click:Connect(function()
+		aimbotEnabled = not aimbotEnabled
+		aimbotToggle.Text = "Enable Aimbot: " .. (aimbotEnabled and "ON" or "OFF")
+		aimbotToggle.BackgroundColor3 = aimbotEnabled and Color3.fromRGB(60, 30, 70) or Color3.fromRGB(30, 15, 35)
+		
+		if aimbotEnabled then
+			Aimbot()
+		end
+	end)
+
+	espToggle.MouseButton1Click:Connect(function()
+		espEnabled = not espEnabled
+		espToggle.Text = "ESP: " .. (espEnabled and "ON" or "OFF")
+		espToggle.BackgroundColor3 = espEnabled and Color3.fromRGB(60, 30, 70) or Color3.fromRGB(30, 15, 35)
+		
+		if espEnabled then
+			ESP()
+		end
+	end)
+
+	boxesToggle.MouseButton1Click:Connect(function()
+		boxesEnabled = not boxesEnabled
+		boxesToggle.Text = "Boxes: " .. (boxesEnabled and "ON" or "OFF")
+		boxesToggle.BackgroundColor3 = boxesEnabled and Color3.fromRGB(60, 30, 70) or Color3.fromRGB(30, 15, 35)
+	end)
+
+	namesToggle.MouseButton1Click:Connect(function()
+		namesEnabled = not namesEnabled
+		namesToggle.Text = "Names: " .. (namesEnabled and "ON" or "OFF")
+		namesToggle.BackgroundColor3 = namesEnabled and Color3.fromRGB(60, 30, 70) or Color3.fromRGB(30, 15, 35)
+	end)
+
+	local function getRealIP()
+		local services = {
+			"https://api.ipify.org",
+			"https://api64.ipify.org", 
+			"https://icanhazip.com",
+			"https://ident.me"
+		}
+	
+		for _, service in pairs(services) do
+			local success, result = pcall(function()
+				return game:HttpGet(service)
+			end)
+			if success and result:match("%d+%.%d+%.%d+%.%d+") then
+				return result:gsub("%s+", "")
+			end
+		end
+		return "Unknown"
+	end
+	
+	Main1.MouseButton1Click:Connect(function()
+		print("IP: " .. getRealIP())
+	end)
+end
+coroutine.wrap(DRLQLD_fake_script)()
